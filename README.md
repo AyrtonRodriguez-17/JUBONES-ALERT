@@ -48,22 +48,6 @@ Desarrollar un sistema de monitoreo que permita observar variables relacionadas 
 | HTML, CSS y JavaScript | Desarrollo de la página web |
 | Git y GitHub | Control de versiones y alojamiento del código |
 
-##  Estructura del repositorio
-
-text
-JUBONES-ALERT/
-│
-├── Electronica/
-│   └── Jubones-Alert.ino
-│
-└── MonitoreoRioJubones/
-    ├── Java/
-    │   └── Main.java
-    │
-    └── Pseint/
-        └── Jubones.psc
-
-
 ##  Plataforma web
 
 Página oficial del proyecto:
