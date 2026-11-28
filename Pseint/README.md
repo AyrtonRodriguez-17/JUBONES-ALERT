@@ -12,4 +12,4 @@ Keneth Renato García Herrera.
 - Organización de las decisiones y procesos del sistema.
 
 ## Archivos
-- `Jubones.psc`: código fuente del algoritmo desarrollado en PSeInt.
+- `JubonesAlert.psc`: código fuente del algoritmo desarrollado en PSeInt.
